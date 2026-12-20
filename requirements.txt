@@ -8,4 +8,3 @@ psycopg-binary==3.3.10
 sqlparse==0.6.1
 tzdata==2026.6
 drf-spectacular==0.30.0
-
